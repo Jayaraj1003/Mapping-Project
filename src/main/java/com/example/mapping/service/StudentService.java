@@ -55,7 +55,7 @@ public class StudentService {
 
             if (courses.size() != request.getCourseIds().stream()
                     .distinct().count()) {
-                throw new RuntimeException("One or more courses not found");
+                throw new RuntimeException("Courses not found");
             }
 
             student.setCourses(courses);
