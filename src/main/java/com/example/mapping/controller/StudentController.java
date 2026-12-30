@@ -34,6 +34,7 @@ public class StudentController {
     @GetMapping
     public ResponseEntity<List<Student>> getAllStudents() {
         log.info("get message ");
+        System.out.println("Hi");
         return ResponseEntity.ok(studentService.getAllStudents());
     }
 
