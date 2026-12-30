@@ -90,7 +90,7 @@ public class StudentService {
     }
 
     // Get all Students
-    @Cacheable
+    @Cacheable(value = "students", key = "#id")
     public List<Student> getAllStudents() {
         return studentRepository.findAll();
     }
