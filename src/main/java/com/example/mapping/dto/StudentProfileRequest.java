@@ -17,4 +17,6 @@ public class StudentProfileRequest {
     private String qualification;
 
     private long AadhaarNumber;
+
+
 }
