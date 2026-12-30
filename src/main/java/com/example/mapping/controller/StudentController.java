@@ -33,8 +33,7 @@ public class StudentController {
 
     @GetMapping
     public ResponseEntity<List<Student>> getAllStudents() {
-        log.info("get message ");
-        System.out.println("Hi");
+        log.info("getmapping message ");
         return ResponseEntity.ok(studentService.getAllStudents());
     }
 
