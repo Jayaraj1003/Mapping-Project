@@ -23,6 +23,7 @@ public class StudentProfileController {
     public ResponseEntity<StudentProfile> createProfile(
             @RequestBody StudentProfileRequest request) {
 
+        System.out.println("hi");
         StudentProfile profile =
                 studentService.createProfile(request);
 
