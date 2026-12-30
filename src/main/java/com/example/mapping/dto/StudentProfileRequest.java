@@ -15,8 +15,4 @@ public class StudentProfileRequest {
     private String phoneNumber;
 
     private String qualification;
-
-    private String department;
-
-
 }
