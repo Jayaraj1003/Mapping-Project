@@ -23,7 +23,7 @@ public class StudentProfileController {
     public ResponseEntity<StudentProfile> createProfile(
             @RequestBody StudentProfileRequest request) {
 
-        String str;
+        String string;
         StudentProfile profile =
                 studentService.createProfile(request);
 
