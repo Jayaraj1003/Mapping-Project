@@ -40,7 +40,7 @@ public class StudentService {
         Department department = departmentRepository
                 .findById(request.getDepartmentId())
                 .orElseThrow(() ->
-                        new RuntimeException("Department not found"));
+                        new RuntimeException("Department not  found"));
 
         Student student = new Student();
 
