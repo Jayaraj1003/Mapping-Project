@@ -5,6 +5,7 @@ import com.example.mapping.dto.StudentRequest;
 import com.example.mapping.dto.StudentProfileRequest;
 import com.example.mapping.entity.*;
 import com.example.mapping.repository.*;
+import lombok.extern.slf4j.Slf4j;
 import org.springframework.cache.annotation.Cacheable;
 import org.springframework.stereotype.Service;
 import org.springframework.transaction.annotation.Propagation;
@@ -12,7 +13,7 @@ import org.springframework.transaction.annotation.Transactional;
 import tools.jackson.databind.annotation.JsonAppend;
 
 import java.util.List;
-
+@Slf4j
 @Service
 public class StudentService {
 
@@ -68,7 +69,6 @@ public class StudentService {
     @Transactional
     public StudentProfile createProfile(
             StudentProfileRequest request) {
-
         Student student = studentRepository
                 .findById(request.getStudentId())
                 .orElseThrow(() ->
