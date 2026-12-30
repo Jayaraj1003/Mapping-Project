@@ -19,22 +19,25 @@ public class StudentController {
 
     private final StudentService studentService;
 
+<<<<<<< HEAD
     public StudentControllerr(StudentService studentService) {
+=======
+    public StudentControllered(StudentService studentService) {
+>>>>>>> ce854b1f727f34e40fa39fccd1a228692d3e41ea
         this.studentService = studentService;
     }
 
     @PostMapping
     public ResponseEntity<Student> createStudent(
             @RequestBody StudentRequest request) {
-        Student student = studentService.createStudent(request);
+        Student student = studentService.createStudent(request);git s
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(student);
     }
 
     @GetMapping
     public ResponseEntity<List<Student>> getAllStudents() {
-        log.info("get message ");
-        System.out.println("Hi");
+        log.info("getmapping message ");
         return ResponseEntity.ok(studentService.getAllStudents());
     }
 
