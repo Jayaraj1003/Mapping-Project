@@ -40,7 +40,7 @@ public class StudentService {
         Department department = departmentRepository
                 .findById(request.getDepartmentId())
                 .orElseThrow(() ->
-                        new RuntimeException("There is No Dept"));
+                        new RuntimeException("There is no Department is there"));
 
         Student student = new Student();
 
@@ -55,7 +55,7 @@ public class StudentService {
 
             if (courses.size() != request.getCourseIds().stream()
                     .distinct().count()) {
-                throw new RuntimeException("One or more courses not found");
+                throw new RuntimeException("Courses not found in student service");
             }
 
             student.setCourses(courses);
