@@ -35,6 +35,7 @@ public class StudentController {
     public ResponseEntity<List<Student>> getAllStudents() {
         log.info("get message ");
         System.out.println("Hi");
+        System.out.println("java");
         return ResponseEntity.ok(studentService.getAllStudents());
     }
 
