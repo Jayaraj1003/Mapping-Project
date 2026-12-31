@@ -26,7 +26,7 @@ public class StudentController {
     @PostMapping
     public ResponseEntity<Student> createStudent(
             @RequestBody StudentRequest request) {
-        Student student = studentService.createStudent(request);
+        Student student = studentService.createStudent(request);git s
         return ResponseEntity.status(HttpStatus.CREATED)
                 .body(student);
     }
