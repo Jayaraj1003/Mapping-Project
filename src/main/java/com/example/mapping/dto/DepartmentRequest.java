@@ -8,4 +8,6 @@ import lombok.Setter;
 public class DepartmentRequest {
 
     private String department;
+
+    private String deptname;
 }

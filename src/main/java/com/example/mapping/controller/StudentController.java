@@ -19,11 +19,7 @@ public class StudentController {
 
     private final StudentService studentService;
 
-<<<<<<< HEAD
-    public StudentControllerr(StudentService studentService) {
-=======
-    public StudentControllered(StudentService studentService) {
->>>>>>> ce854b1f727f34e40fa39fccd1a228692d3e41ea
+    public StudentController(StudentService studentService) {
         this.studentService = studentService;
     }
 

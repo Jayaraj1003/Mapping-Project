@@ -15,6 +15,4 @@ public class StudentProfileRequest {
     private String phoneNumber;
 
     private String qualification;
-
-    private long AadhaarNumber;
 }
