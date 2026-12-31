@@ -10,4 +10,5 @@ public class DepartmentRequest {
     private String department;
 
     private int id;
+    private int age;
 }
